@@ -8,16 +8,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>Jogo Adivinhação</title>
+    <script src="script.js"></script>
 </head>
 <body>
     <main class="organization h-100">
         <div class="organization div">
             <h1>Jogo de Adivinhação</h1>
             <h2 class="mt-1">Acerte o número misterioso de 1 a 100. Você receberá dicas conforme dá seus palpites.</h2>
-            <p class="mt-1">Exemplo</p>
-            <input class="mt-2" type="number" placeholder="Digite um número">
-            <p class="mt-1">Exemplo</p>
-            <button class="mt-2">Chutar</button>
+            <p id="dica" class="mt-1">Você possui 10 tentativas restantes.</p>
+            <input id="valor" class="mt-2" type="number" placeholder="Digite um número">
+            <p id="texto" class="mt-1"></p>
+            <button id="chutar" onclick="tryNumber()" class="mt-2">Chutar</button>
         </div>
     </main>
 </body>
